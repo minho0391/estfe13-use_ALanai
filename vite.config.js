@@ -5,6 +5,7 @@ import react from "@vitejs/plugin-react";
 export default defineConfig({
   plugins: [react()],
   server: {
+    //로컬서버로 확인시에만 적용 옵션
     proxy: {
       // 브라우저 -> http://localhost:5173/api/...  (동일 출처)
       // Vite가 -> https://kdt-api-function.azurewebsites.net/api/... 로 프록시
